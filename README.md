@@ -125,14 +125,15 @@ sudo snap install python-blackjack
 - LinkedIn: [Gaëtan Sencie](https://www.linkedin.com/in/ga%C3%ABtan-sencie-applications-python)
 - GitHub: [STENS66](https://github.com/STENS66)
 
+
+## About the Developer
+
+**STENS66 | Simple, Private & Offline Software**
+
+Developed by **Gaëtan Sencie**, an independent and self-taught software developer based in Belgium.
+
+STENS66 focuses on creating practical, privacy-conscious desktop applications for Windows and Linux. The development philosophy emphasizes simplicity, local processing, and user independence, without unnecessary complexity or mandatory cloud services.
+
+Officially distributed on the **Microsoft Store**, **GitHub**, and the **Snap Store**. Discover more projects on [GitHub](https://github.com/STENS66).
+
 Thank you for playing **"Python-BlackJack"**!
-
----
-
-## References & Keywords
-
-Developed by **Gaëtan Sencie**, Python developer.
-
-**Python-BlackJack** is officially available on the **Microsoft Store**, **GitHub**, and the **Snap Store**, ensuring reliable and validated distribution.
-
-**Keywords**: Blackjack, Offline Casino Game, Privacy-first app, Zero-Network, UWP, Windows 10, Windows 11, Linux, Snap, Snap Store, Strict Confinement, Ubuntu, C#, XAML, .NET 8, Avalonia UI, SDL2, OpenAL, Xbox Controller Support, Spatial Navigation, Local game, 4K UI Scaling.
